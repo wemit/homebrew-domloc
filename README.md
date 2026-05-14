@@ -1,6 +1,6 @@
 # homebrew-domloc
 
-Homebrew tap for [domloc](https://github.com/wemit/domloc) — local domain routing for developers.
+Homebrew tap for [domloc](https://github.com/wemit/domloc) — local domain routing for development.
 
 ## Install
 
