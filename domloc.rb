@@ -1,25 +1,25 @@
 class Domloc < Formula
   desc "Local domain routing for developers — zero config HTTPS reverse proxy"
   homepage "https://github.com/wemit/domloc"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/wemit/domloc/releases/download/v#{version}/domloc-darwin-arm64.tar.gz"
-      sha256 "4d1695a5ae6c94a648042085c8264d5146915028621cf9db7c174709d856f780"
+      sha256 "82c6d0584cec5a50ab28108a622eb7af7bac0c81518f17beea929542b66ac6cb"
     else
       url "https://github.com/wemit/domloc/releases/download/v#{version}/domloc-darwin-amd64.tar.gz"
-      sha256 "2f5c0b001cf5de0ff7372eed5860ee87383c8f61b0593a38371ea4525915389e"
+      sha256 "518f143d327e45ab9ef27042f5b6302bd98f4ae065d8a13e9cfc4f989ccc48e6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/wemit/domloc/releases/download/v#{version}/domloc-linux-arm64.tar.gz"
-      sha256 "1a86c0a6f64767247436fcac108b9b078a726999f5fcd0ecfd05ee0fb21b58ad"
+      sha256 "54d4afb78e8c3289136f20784d5364b1d13aea83bdb49dbe22b4b75465136bf9"
     else
       url "https://github.com/wemit/domloc/releases/download/v#{version}/domloc-linux-amd64.tar.gz"
-      sha256 "d039dd16ad2f97e728ceef5fc239e1ba1bbb485b5a09b4067f6fc6786f66a983"
+      sha256 "6a48922d149fb7fc8052000d6b601c007c30895f35bea11fa3e865676fcd4194"
     end
   end
 
